@@ -1,9 +1,9 @@
 /songs
 /venv
-clap_check.py
-diagnose.py
 /path
 /pycache
-musicfind_index.npz
 .DS_Store
 __pycache__
+clap_check.py
+diagnose.py
+musicfind_index.npz
